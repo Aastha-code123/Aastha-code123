@@ -1,44 +1,69 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9A7&height=220&section=header&text=AASTHA%20GARG&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst+%F0%9F%93%8A;Python+%7C+SQL+%7C+Power+BI+%7C+Excel;Data+%7C+Insights+%7C+Visualization;Always+Learning+%F0%9F%9A%80" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:2CB67D,100:00B4D8&height=240&section=header&text=AASTHA%20GARG&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=DATA%20%7C%20CODE%20%7C%20INSIGHTS&descAlignY=58&descSize=18"/>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=Aastha-code123&label=Profile%20Views&color=6C63FF&style=for-the-badge"/>
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=7F5AF0&center=true&vCenter=true&width=750&lines=Aspiring+Data+Analyst+%F0%9F%93%8A;Python+%7C+SQL+%7C+Power+BI+%7C+Excel;Turning+Raw+Data+into+Meaningful+Insights+%F0%9F%92%A1;Learning+%E2%80%A2+Building+%E2%80%A2+Growing+%F0%9F%9A%80" alt="Typing SVG"/>
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Data%20Analytics-7F5AF0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Aastha-code123&label=PROFILE%20VIEWS&color=7F5AF0&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## ✨ A Little About Me
 
-```yaml
-Name: Aastha Garg
-Education: B.Tech Computer Science Engineering
-Role: Aspiring Data Analyst
-Focus: Data Analytics & Problem Solving
+<table>
+<tr>
+<td width="55%">
 
-Currently:
-  - Learning Advanced SQL
-  - Building Power BI Dashboards
-  - Practicing DSA
-  - Working on Real-World Data Projects
+### 👩‍💻 Who Am I?
 
-Goal:
-  Turn raw data → meaningful insights → better decisions 📊
+🎓 **B.Tech CSE Student**
+📊 **Aspiring Data Analyst**
+🐍 Python & SQL enthusiast
+📈 Exploring Power BI & Data Visualization
+🧠 DSA & Problem Solving learner
+🚀 Building projects and learning every day
+
+</td>
+
+<td width="45%">
+
+```text
+┌──────────────────────┐
+│   DATA → INSIGHTS    │
+│                      │
+│   Learn   📚         │
+│   Build   🛠️         │
+│   Analyze 📊         │
+│   Improve 🚀         │
+└──────────────────────┘
 ```
+
+</td>
+</tr>
+</table>
 
 ---
 
-## ⚡ Tech Stack
+## 🧰 My Toolkit
 
 <div align="center">
 
-### 📊 Data Analytics
+### 🐍 Programming & Data
 
 <img src="https://skillicons.dev/icons?i=python,mysql"/>
 
@@ -46,10 +71,10 @@ Goal:
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
-### 💻 Development & Tools
+### ⚙️ Tools
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter"/>
 
@@ -57,11 +82,11 @@ Goal:
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Aastha-code123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Aastha-code123&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="180"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aastha-code123&theme=tokyonight&hide_border=true" height="180"/>
 
@@ -69,66 +94,84 @@ Goal:
 
 ---
 
-## 🧠 Most Used Languages
+## 💻 Language Distribution
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aastha-code123&layout=donut&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aastha-code123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="420"/>
 
 </div>
 
 ---
 
-## 🎯 2026 Goals
+## 🎯 What I'm Working On
 
 <div align="center">
 
-| Goal                       | Progress      |
-| -------------------------- | ------------- |
-| 🐍 Python                  | 🔄 Improving  |
-| 🗄️ SQL                    | 🔄 Learning   |
-| 📊 Power BI                | 🔄 Learning   |
-| 🧠 DSA                     | 🔄 Practicing |
-| 💼 Data Analytics Projects | 🚀 Building   |
+|     📌 Area     | 🚀 Focus                         |
+| :-------------: | :------------------------------- |
+|   🗄️ **SQL**   | Advanced Queries & Data Analysis |
+| 📊 **Power BI** | Dashboards & DAX                 |
+|  🐍 **Python**  | Data Analysis & Visualization    |
+|    🧠 **DSA**   | Problem Solving                  |
+| 💼 **Projects** | Real-World Data Analytics        |
 
 </div>
 
 ---
 
-## 🌱 Currently Learning
+## 🌱 Learning Journey
 
 ```text
-📌 Advanced SQL
-📌 Power BI & DAX
-📌 Data Analytics
-📌 Data Visualization
-📌 DSA & Problem Solving
+                    ┌──────────────┐
+                    │     DATA     │
+                    └──────┬───────┘
+                           ↓
+                    🧹 CLEANING
+                           ↓
+                    🔍 EXPLORATION
+                           ↓
+                    🗄️ SQL ANALYSIS
+                           ↓
+                    📊 VISUALIZATION
+                           ↓
+                    💡 INSIGHTS
+                           ↓
+                    🚀 DECISIONS
 ```
 
 ---
 
-## 💭 My Approach
-
-> **Learn → Build → Analyze → Improve → Repeat 🔁**
-
-I believe the best way to learn technology is by **building real projects and solving real problems.**
-
----
-
-## 🤝 Connect With Me
+## 💭 My Philosophy
 
 <div align="center">
 
-<a href="YOUR_LINKEDIN_URL">
+### **"Don't just collect data. Understand it."** 📊
+
+*Every dataset has a story — I'm learning how to find it.*
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="www.linkedin.com/in/garg-aastha">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+ 
+
+<a href="https://aastha-space.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Explore-7F5AF0?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+ 
+
+<a href="mailto:gargaastha811@gmail.com">
+<img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </div>
@@ -137,10 +180,8 @@ I believe the best way to learn technology is by **building real projects and so
 
 <div align="center">
 
-### ✨ *"Turning data into meaningful insights."*
+### ⭐ Thanks for stopping by!
 
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,100:6C63FF&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:2CB67D,100:7F5AF0&height=130&section=footer"/>
 
 </div>
